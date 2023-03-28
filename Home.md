@@ -6,7 +6,7 @@ It is intended to encompass three main Features:
 - a listening behavior visualizer
 
 
-## User stories
+# User stories
 01. As a user I want to be able to create a account
 02. As a user I want to be able to **log in** to my account
 03. As a user I want to be able to **log out** from the website
